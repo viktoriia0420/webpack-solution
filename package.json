@@ -1,0 +1,22 @@
+{
+  "name": "webpack-v1",
+  "version": "1.0.0",
+  "description": "https://viktoriia0420.github.io/first-website-web-core-6.8/",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack --config webpack.config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "copy-webpack-plugin": "^13.0.1",
+    "html-webpack-plugin": "^5.6.4",
+    "webpack": "^5.102.0",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "swiper": "^12.0.2"
+  }
+}

@@ -1,0 +1,5 @@
+@import url('./style.css');
+@import url('./adaptive.css');
+@import url('../src2/style.css');
+@import url('../src3/style.css');
+@import url('../src3/adaptive.css');
